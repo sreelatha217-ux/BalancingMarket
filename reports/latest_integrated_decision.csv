@@ -1,0 +1,5 @@
+Step,Historical_Basis_Time_UTC,Predicted_Direction,Direction_Confidence_Pct,Recommended_Action,Bid_Price_EUR_per_MWh,Bid_Quantity_MW
++15 min,2026-08-07 07:45:00 UTC,UP REGULATION,43.1,BID UP-REGULATION (discharge/reduce load),175.92,5.0
++30 min,2026-08-07 08:00:00 UTC,DOWN REGULATION,41.1,BID DOWN-REGULATION (charge/increase load),0.77,5.0
++45 min,2026-08-07 08:15:00 UTC,UP REGULATION,42.4,BID UP-REGULATION (discharge/reduce load),182.23,5.0
++60 min,2026-08-07 08:30:00 UTC,UP REGULATION,81.1,BID UP-REGULATION (discharge/reduce load),183.68,5.0

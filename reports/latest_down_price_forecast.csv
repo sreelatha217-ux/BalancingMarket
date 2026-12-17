@@ -1,0 +1,5 @@
+Step,Historical_Basis_Time_DK,Predicted_Down_Regulation_Price_EUR,Model_MAE_EUR_per_MWh,Model_RMSE_EUR_per_MWh,Model_R2
++15 min,2026-08-07 08:45:00+0200,0.02,2.59,41.05,0.0163
++30 min,2026-08-07 09:00:00+0200,0.02,2.59,41.05,0.0163
++45 min,2026-08-07 09:15:00+0200,0.22,2.59,41.05,0.0163
++60 min,2026-08-07 09:30:00+0200,0.77,2.59,41.05,0.0163

@@ -1,0 +1,8 @@
+{
+  "label": "Up_Regulation_Price",
+  "mae_eur_per_mwh": 46.47,
+  "rmse_eur_per_mwh": 112.82,
+  "r2": 0.3729,
+  "n_test_rows": 7008,
+  "trained_at_utc": "2026-07-24 12:52:06 UTC"
+}

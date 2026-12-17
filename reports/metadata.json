@@ -1,0 +1,12 @@
+{
+  "run_time_DK": "2026-08-07 09:53:30+0200",
+  "price_area": "DK1",
+  "frequency": "15min",
+  "prediction_length": "4",
+  "requested_start": "2026-08-06T09:30",
+  "requested_end": "2026-08-07T09:45",
+  "estimated_new_raw_records": "120",
+  "total_records_in_cache": "35040",
+  "available_history_start_utc": "2025-08-07 07:45:00+00:00",
+  "available_history_end_utc": "2026-08-07 07:30:00+00:00"
+}
